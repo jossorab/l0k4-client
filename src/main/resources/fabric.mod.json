@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "l0k4client",
+  "version": "${version}",
+  "name": "L0K4 Client",
+  "description": "L0K4 Client - Custom Fabric client mod",
+  "authors": ["L0K4"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/l0k4client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.l0k4.client.L0k4Client"
+    ]
+  },
+  "mixins": [
+    "l0k4client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
